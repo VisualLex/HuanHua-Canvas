@@ -2,9 +2,9 @@
 
 幻画画布是一款在本机运行的无限画布。你可以把文本、图片、视频和音频放到同一张画布，用连线接入 ComfyUI 或 RunningHub，再把生成结果整理、比较或合成为视频。
 
-## 本地预览与下载
+[幻画画布官网](https://visuallex.github.io/HuanHua-Canvas/)
 
-在本仓库目录运行 `python preview.py`，然后打开 [本地官网](http://127.0.0.1:4178/)。本机 `release/` 里的测试包可从页面「下载与安装」获取。
+## 下载与安装
 
 公开版本发布后，可在 [GitHub Releases](https://github.com/VisualLex/HuanHua-Canvas/releases) 的附件（Assets）中下载。
 
