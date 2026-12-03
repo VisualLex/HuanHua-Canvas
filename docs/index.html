@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e1420">
+  <meta name="description" content="幻画画布是一款本地无限画布。把文字、图片、视频和音频放在一起，用节点连接 ComfyUI 或 RunningHub。">
+  <title>幻画画布 · 本地 AI 创作画布</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="download.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="#top">
+        <img src="assets/logo.svg" width="26" height="26" alt="">
+        <span>幻画画布</span>
+      </a>
+      <nav aria-label="主导航">
+        <a class="nav-link" href="#download">下载与安装</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">
+          <span class="hero-name">幻画</span>
+          <span class="hero-heading"><span>让想像，</span><span>在此成画</span></span>
+        </h1>
+        <p class="hero-description">把文字、图片、视频和音频放到一张本地画布，用节点连接 ComfyUI 或 RunningHub。</p>
+        <div class="download-actions">
+          <a class="button" href="#download">
+            <span class="download-icon" aria-hidden="true"></span>
+            查看下载指南
+          </a>
+          <details id="download-picker" class="download-picker">
+            <summary><span class="sr-only">下载平台选项</span></summary>
+            <ul class="download-menu">
+              <li><a href="#windows-setup">Windows x64 <span>安装版与绿色版</span></a></li>
+              <li><a href="#macos-arm64">macOS Apple 芯片 <span>ARM64 · DMG</span></a></li>
+              <li><a href="#macos-x86-64">macOS Intel 芯片 <span>x86_64 · DMG</span></a></li>
+            </ul>
+          </details>
+        </div>
+      </div>
+      <figure class="canvas">
+        <div class="canvas-stage">
+          <img src="assets/app-home.png" width="1440" height="900" fetchpriority="high"
+            alt="幻画画布首页，左侧是项目导航，中间是创作输入框和新建项目入口。">
+        </div>
+        <figcaption>
+          <span>幻画画布首页</span>
+          <a class="preview-link" href="assets/app-home.png" target="_blank" rel="noopener">查看大图<span class="sr-only">（新标签页）</span></a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="download" class="download wrap" aria-labelledby="download-title">
+      <div class="download-header">
+        <h2 id="download-title">下载与安装</h2>
+        <p class="download-status" id="download-status" aria-live="polite">公开下载暂未开放</p>
+        <a class="preview-link" href="https://github.com/VisualLex/HuanHua-Canvas/releases">查看 GitHub 发布页</a>
+      </div>
+
+      <div class="download-guide">
+        <p class="download-intro">选择与你电脑匹配的安装包。Mac 用户可以打开「关于本机」查看芯片类型。</p>
+        <dl class="download-options">
+          <div class="download-option" id="windows-setup" tabindex="-1">
+            <dt>Windows x64 安装版 <span class="file-type">.exe</span></dt>
+            <dd>
+              <p>双击安装程序，完成后从开始菜单打开幻画画布。</p>
+              <a class="package-link" data-release-file="HuanhuaCanvas-Setup-0.1.0.exe" download hidden>下载 Windows 安装版</a>
+            </dd>
+          </div>
+          <div class="download-option" id="windows-portable" tabindex="-1">
+            <dt>Windows x64 绿色版 <span class="file-type">.zip</span></dt>
+            <dd>
+              <p>完整解压，再打开文件夹里的 <code>huanhua.exe</code>。</p>
+              <a class="package-link" data-release-file="HuanhuaCanvas-Portable-0.1.0.zip" download hidden>下载 Windows 绿色版</a>
+            </dd>
+          </div>
+          <div class="download-option" id="macos-arm64" tabindex="-1">
+            <dt>macOS Apple 芯片 <span class="file-type">ARM64</span></dt>
+            <dd>
+              <p>适用于搭载 Apple 芯片（如 M 系列）的 Mac。</p>
+              <a class="package-link" data-release-file="HuanhuaCanvas-0.1.0-macos-arm64-local.dmg" download hidden>下载 Apple 芯片版 DMG</a>
+            </dd>
+          </div>
+          <div class="download-option" id="macos-x86-64" tabindex="-1">
+            <dt>macOS Intel 芯片 <span class="file-type">x86_64</span></dt>
+            <dd>
+              <p>适用于搭载 Intel 处理器的 Mac。</p>
+              <a class="package-link" data-release-file="HuanhuaCanvas-0.1.0-macos-x86_64-local.dmg" download hidden>下载 Intel 芯片版 DMG</a>
+            </dd>
+          </div>
+        </dl>
+        <div class="download-notes">
+          <p>Windows 缺少 WebView2 时，安装器会尝试联网安装。使用绿色版前，请先装好 WebView2。</p>
+          <p>在 Mac 上打开 DMG，将幻画拖入「应用程序」。</p>
+          <p class="checksum-note"><a class="package-link" data-release-file="SHA256SUMS.txt" download hidden>下载 SHA-256 校验清单</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-content">
+      <span>幻画画布</span>
+      <a class="nav-link" href="#top">回到顶部</a>
+    </div>
+  </footer>
+</body>
+</html>
