@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "channels": {
+    "stable": {
+      "releaseUrl": "https://github.com/VisualLex/HuanHua-Canvas/releases/tag/v0.2.0",
+      "version": "0.2.0",
+      "assets": {
+        "macosArm64": {
+          "sha256": "61d2c344269e92ac5b25f0dfbfe622bbaddfe932b8adf00dcf79fa9a8fe31d2f",
+          "size": 215439163,
+          "url": "https://github.com/VisualLex/HuanHua-Canvas/releases/download/v0.2.0/HuanhuaCanvas-0.2.0-macos-arm64-local.dmg"
+        },
+        "macosIntel": {
+          "sha256": "e1fa20979619a540794a334263ed005666074c174b883fcc7c67f86fc9daf97f",
+          "size": 215245397,
+          "url": "https://github.com/VisualLex/HuanHua-Canvas/releases/download/v0.2.0/HuanhuaCanvas-0.2.0-macos-x86_64-local.dmg"
+        },
+        "windowsPortable": {
+          "sha256": "9c6674b0f2f9592c4bf9531f1d2199ff5b4e9d400568f5387d5047a34655fa8f",
+          "size": 218069394,
+          "url": "https://github.com/VisualLex/HuanHua-Canvas/releases/download/v0.2.0/HuanhuaCanvas-Portable-0.2.0.zip"
+        },
+        "windowsInstaller": {
+          "sha256": "419621bea0ce393095f266d4b5f397e0fe5c96b84f2de6090a5041a1cd032f47",
+          "size": 171388402,
+          "url": "https://github.com/VisualLex/HuanHua-Canvas/releases/download/v0.2.0/HuanhuaCanvas-Setup-0.2.0.exe"
+        }
+      }
+    }
+  }
+}
