@@ -24,4 +24,10 @@
 
 Windows 桌面版的画布和配置保存在 `%APPDATA%\huanhua-canvas`。要完整备份，退出应用后复制这个目录。
 
+## 交流群
+
+使用中遇到问题，或想看看别人怎么用幻画，欢迎加入 QQ 群。群号：1140487282
+
+<img src="docs/assets/qrcode_1797338859492.jpg" width="260" alt="幻画画布 QQ 交流群二维码，群号 1140487282">
+
 [更新记录](CHANGELOG.md) · [第三方组件声明](THIRD_PARTY_NOTICES.md)
